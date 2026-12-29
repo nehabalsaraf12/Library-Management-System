@@ -9,6 +9,7 @@ Calculates overdue fines (14-day limit, ₹2 per late day)
 Shows available copies using a view
 
 **#ER Diagram:**
+'''
 +------------------+              +------------------+
 |      BOOKS       |              |     MEMBERS      |
 +------------------+              +------------------+
@@ -29,7 +30,7 @@ Shows available copies using a view
                  | issue_date       |
                  | return_date      |
                  +------------------+
-                 
+'''
 **#How to run:**
 
 Requires MySQL 8.0 or later. In MySQL Workbench, open and run these files in order:
