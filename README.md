@@ -2,6 +2,11 @@
 
 A small MySQL project that tracks books, members and loans.
 
+## Tables
+- **books**: title, author, category and number of copies
+- **members**: name and phone number
+- **loans**: which member borrowed which book, with issue and return dates
+  
 ## Features
 - Lists books not yet returned
 - Finds the most borrowed book and members who never borrowed
@@ -32,14 +37,11 @@ A small MySQL project that tracks books, members and loans.
                  +------------------+
 ```
 
-## How to run
-Run these files in MySQL Workbench in order:
-
-1. `schema.sql`
-2. `data.sql`
-3. `queries.sql`
-
-The fine query uses `CURDATE()`, so results change depending on the day it is run.
+## How to Run
+Run these files in MySQL Workbench, in this order:
+1. `Schema.sql` (creates the database and tables)
+2. `Data.sql` (adds sample data)
+3. `Queries.sql` (runs the queries)
 
 ## Concepts used
 Primary and foreign keys, constraints, joins, GROUP BY, date functions and views.
